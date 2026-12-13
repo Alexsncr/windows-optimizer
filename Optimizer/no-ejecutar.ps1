@@ -137,23 +137,7 @@ if (-not (Test-Path -LiteralPath $RootBase)) {
     Read-Host "Pulsa Enter para cerrar"
     exit 1
 }
-
-# 1. Perfil principal de FPS
-Write-Seccion "Perfil de registro (2. 28 mas fps.reg)"
-Aplicar-Reg -Ruta $RegMasFps
-
-# 2. Ajustes de Windows y Plan de energía
-Write-Seccion "Ajustes de Windows y energía"
-Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "4. Ajustes de windows\2. settings.bat")
-Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "4. Ajustes de windows\3. Tweaks para mejorar la latencia.bat")
-Aplicar-Reg             -Ruta (Join-Path $AlexBase "5. Plan de energia\4. optimizar recursos.reg")
-
-# 3. Procesos
-Write-Seccion "Agilizar procesos"
-Aplicar-Reg -Ruta (Join-Path $AlexBase "8. disminuir procesos\1. Agilizar procesos\Agilizar el tiempo de cierre de procesos y servicios para acelerar apagado del sistema.reg")
-Aplicar-Reg -Ruta (Join-Path $AlexBase "8. disminuir procesos\1. Agilizar procesos\Disminuir tiempo de respuesta de ejecucion de procesos.reg")
-
-# 4. Memoria RAM y almacenamiento (única pregunta al usuario)
+# 1. Memoria RAM y almacenamiento (única pregunta al usuario)
 Write-Seccion "Optimización de memoria RAM y almacenamiento"
 $entradaRam = Read-Host "¿Cuánta memoria RAM tienes en GB? (Ej: 8, 16, 32, 64)"
 $ramNum = ($entradaRam -replace "[^0-9]", "")
@@ -162,6 +146,22 @@ if ($ramNum) {
     Aplicar-Reg -Ruta (Join-Path $AlexBase "8. disminuir procesos\$ramNum`GB de ram.reg")
     Aplicar-Reg -Ruta (Join-Path $RootBase "Registry Tweaks\2 Svc Host Split\$ramNum`GB Ram.reg")
 }
+
+Aplicar-Reg -Ruta (Join-Path $AlexBase "10. optimizar almacenamiento y ram\1. Regedits\memory management.reg")
+# 2. Perfil principal de FPS
+Write-Seccion "Perfil de registro (2. 28 mas fps.reg)"
+Aplicar-Reg -Ruta $RegMasFps
+
+# 3. Ajustes de Windows y Plan de energía
+Write-Seccion "Ajustes de Windows y energía"
+Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "4. Ajustes de windows\2. settings.bat")
+Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "4. Ajustes de windows\3. Tweaks para mejorar la latencia.bat")
+Aplicar-Reg             -Ruta (Join-Path $AlexBase "5. Plan de energia\4. optimizar recursos.reg")
+
+# 4. Procesos
+Write-Seccion "Agilizar procesos"
+Aplicar-Reg -Ruta (Join-Path $AlexBase "8. disminuir procesos\1. Agilizar procesos\Agilizar el tiempo de cierre de procesos y servicios para acelerar apagado del sistema.reg")
+Aplicar-Reg -Ruta (Join-Path $AlexBase "8. disminuir procesos\1. Agilizar procesos\Disminuir tiempo de respuesta de ejecucion de procesos.reg")
 
 Aplicar-Reg -Ruta (Join-Path $AlexBase "10. optimizar almacenamiento y ram\1. Regedits\memory management.reg")
 
