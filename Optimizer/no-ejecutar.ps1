@@ -2,7 +2,7 @@
 
 $ErrorActionPreference = "Continue"
 
-$RootBase = "%USERPROFILE%\Downloads\Optimizer\Optimizer\Optimizer"
+$RootBase = Join-Path $env:USERPROFILE "Downloads\Optimizer\Optimizer\Optimizer"
 $AlexBase = Join-Path $RootBase "Optimizacion by TheAlexGames"
 
 $RegMasFps      = Join-Path $AlexBase "11. regedits\2. 28 mas fps.reg"
@@ -10,7 +10,6 @@ $DohTemplateUrl = "https://cloudflare-dns.com/dns-query"
 
 $ColorOriginalFg = $Host.UI.RawUI.ForegroundColor
 $ColorOriginalBg = $Host.UI.RawUI.BackgroundColor
-
 function Restaurar-ColoresConsola {
     try {
         [Console]::ResetColor()
