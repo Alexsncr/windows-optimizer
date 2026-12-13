@@ -179,8 +179,9 @@ Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "6. Optimizar internet\1. Twe
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "6. Optimizar internet\1. Tweeks\2. limpieza dns.bat")
 Configurar-DnsCloudflareTodasRedes -DnsPrimario "1.1.1.1" -DnsSecundario "1.0.0.1" -TemplateUrl $DohTemplateUrl
 
-# 7. Resto de tweaks del paquete (sin WinLowLatency.bat ni ViveTool)
+# 7. Resto de tweaks del paquete
 Write-Seccion "Tweaks adicionales del paquete"
+Ejecutar-ScriptSinPausa -Ruta (Join-Path $RootBase "Windows Optimizations\WinLowLatency.bat")
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $RootBase "Batch Optimizations\Clear DNS Cache (Ping Improve).cmd")
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $RootBase "BcdEdit Tweaks\Latency BCD Tweaks.bat")
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $RootBase "Gpu (Nvidia only)\Hidden Reg Tweaks\Advanced Hidden Nvidia Gpu Tweaks.bat")
@@ -201,7 +202,7 @@ Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "13. eliminar archivos tempor
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "13. eliminar archivos temporales\4. Limpieza automatica\2. Limpieza de cache de inicio de sesion.bat")
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "13. eliminar archivos temporales\4. Limpieza automatica\3. Limpieza de archivos basura.bat")
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "13. eliminar archivos temporales\4. Limpieza automatica\4. Limpieza de cache de actualizacion de windows.bat")
-Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "13. eliminar archivos temporales\4. Limpieza automatica\5. Limpieza de chache de registro.bat")
+Ejecutar-ScriptSinPausa -Ruta (Join-Path $AlexBase "13. eliminar archivos temporales\4. Limpieza automatica\5. Limpieza de cache de registro.bat")
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $RootBase "Batch Optimizations\Delete Log Files.cmd")
 Ejecutar-ScriptSinPausa -Ruta (Join-Path $RootBase "Batch Optimizations\Delete Temporary Files.cmd")
 Configurar-DnsCloudflareTodasRedes -DnsPrimario "1.1.1.1" -DnsSecundario "1.0.0.1" -TemplateUrl $DohTemplateUrl
