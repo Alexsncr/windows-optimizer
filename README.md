@@ -21,6 +21,8 @@ BCD and Windows registry configurations
 
 Inside the optimizer there are .bat, .cmd, .reg files, shortcuts and legitimate third-party tools commonly used for system optimization and diagnostics.
 
+IMPORTANT: DO NOT MODIFY ANY FILE NAMES. OTHERWISE, THE FILE WITH THE MODIFIED NAME WILL NOT BE APPLIED CORRECTLY IN THE QUICK OPTIMIZATION SCRIPT.
+
 Before using any file, it is recommended to understand what each tweak or configuration does if you are not familiar with it.
 
 Recommended:
@@ -54,6 +56,8 @@ Optimización del inicio de Windows y de los procesos
 Configuraciones de BCD y del Registro de Windows
 
 Dentro del optimizador encontrarás archivos .bat, .cmd, .reg, accesos directos y herramientas legítimas de terceros utilizadas habitualmente para la optimización y el diagnóstico del sistema.
+
+IMPORTANTE: NO MODIFICAR NINGÚN NOMBRE DE NINGÚN ARCHIVO. DE LO CONTRARIO, EN EL SCRIPT DE OPTIMIZACIÓN RÁPIDA NO SE APLICARÁ CORRECTAMENTE EL ARCHIVO CON EL NOMBRE MODIFICADO.
 
 Antes de utilizar cualquier archivo, se recomienda comprender qué hace cada ajuste o configuración, especialmente si no estás familiarizado con ellos.
 
