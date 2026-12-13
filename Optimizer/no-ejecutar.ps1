@@ -2,7 +2,7 @@
 
 $ErrorActionPreference = "Continue"
 
-$RootBase = "C:\Users\alsac\Downloads\Optimizer\Optimizer\Optimizer"
+$RootBase = "%USERPROFILE%\Downloads\Optimizer\Optimizer\Optimizer"
 $AlexBase = Join-Path $RootBase "Optimizacion by TheAlexGames"
 
 $RegMasFps      = Join-Path $AlexBase "11. regedits\2. 28 mas fps.reg"
